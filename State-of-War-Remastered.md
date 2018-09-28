@@ -1,1 +1,1 @@
-Welcome to the SOW-Remastered wiki!
+Welcome to the brand new State-of-War!
